@@ -1,0 +1,14 @@
+{
+  "thumbnail": "books/ever-seen-a-cat/thumbnail.png",
+  "pages": [
+    { "file": "books/ever-seen-a-cat/processed/amusement park.png", "name": "Amusement Park" },
+    { "file": "books/ever-seen-a-cat/processed/beach.png", "name": "Beach" },
+    { "file": "books/ever-seen-a-cat/processed/cafe.png", "name": "Cafe" },
+    { "file": "books/ever-seen-a-cat/processed/cottage.png", "name": "Cottage" },
+    { "file": "books/ever-seen-a-cat/processed/gallery.png", "name": "Gallery" },
+    { "file": "books/ever-seen-a-cat/processed/greenhouse.png", "name": "Greenhouse" },
+    { "file": "books/ever-seen-a-cat/processed/house.png", "name": "House" },
+    { "file": "books/ever-seen-a-cat/processed/ice cream.png", "name": "Ice Cream" },
+    { "file": "books/ever-seen-a-cat/processed/recreation.png", "name": "Recreation" }
+  ]
+}
